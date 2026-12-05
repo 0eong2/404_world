@@ -24,3 +24,7 @@ CH01 · Handover: 카카오톡 v02 (인스타그램 연결 추가) + 인사 조�
 - `CH01/instagram/` — 윤호의 게시물 (관리청과 동일한 yunho.png 재사용)
 - 카카오톡 휴대전화 홈 화면의 Instagram 아이콘에서 이동 가능.
 - 실제 계정 연결 없음. 좋아요, 저장, 댓글 열기만 가상 조작.
+
+## CH02 dispatch
+- `CH02/dispatch/`: simulated phone notification; optional sound after user gesture.
+- `CH02/images/02-03_compatibility.png`: evaluation result.
